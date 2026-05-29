@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: mapa-cultural
+  datasource:
+    url: jdbc:mysql://localhost:3306/mapa_cultural?createDatabaseIfNotExist=true
+    username: seuusername
+    password: suasenha
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8082
+
